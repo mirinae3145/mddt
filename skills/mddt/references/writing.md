@@ -123,7 +123,8 @@ It applies the other steps of this procedure in this order, so that moves, the f
 1. Note the question, kind, and reader of each file and topic.
    Also note links into the tree from outside the collection, such as other repositories or instructions, which the checker cannot see.
 1. Design the target tree from the entry document down before moving anything, placing each topic as [placing a document](#placing-a-document) describes.
-   When the request does not settle the target tree or which documents the restructuring covers, show the design to the requester first.
+   Also decide which records of a past state, such as decided decision records and dated history entries, the project keeps as written.
+   When the request and the project's guidance leave that choice, the target tree, or the scope open, show the design to the requester first.
    When no one can answer, follow the design and report it with the result.
 1. Move files first and headings within files second, updating the links to each moved target.
    Keep the wording of moved content, as [growing and shrinking](#growing-and-shrinking) describes.
@@ -135,6 +136,7 @@ It applies the other steps of this procedure in this order, so that moves, the f
    Rules or steps written as prose are common cases.
    Split sentences and paragraphs over the [length limits](model.md#paragraphs-and-sentences) where each condition stays with what it qualifies, and keep them whole where it would not.
    Compare each block's facts before and after, including which item each condition qualifies, as [choosing forms](#choosing-forms) describes.
+   - The pass leaves the records that step 3 keeps as written.
 1. Rewrite the parts and topics whose question the new structure changed.
    Then rewrite overviews and parent summaries from the deepest changed documents up, as [rules for new writing](#rules-for-new-writing) describe.
 1. Check the result as [checking](#checking) describes for a requested restructuring, running the checker on the whole collection.
@@ -196,7 +198,7 @@ Findings the task did not cause, and requests to restructure, are handled as fol
   Apply sentence-level findings as well where the fix leaves the rendered document as it was, such as splitting lines for `line-sentences`.
   Other sentence-level findings need rewriting, which the procedure's rewrites and forms pass take up.
   A finding kept because its fix would separate a condition from what it qualifies is a valid outcome, like other warnings that remain after judgment.
-  So is one in a block whose form a recognized convention fixes.
+  So is one in a block whose form a recognized convention fixes, or in a record kept as written.
 
 When a structural finding is unclear, read the outline the checker prints for that file.
 It shows how each H2 was classified, the deepest list nesting in each section, and how many items carry names in each form.
