@@ -45,7 +45,7 @@ What to read before a change depends on which files it touches:
 - **Hook**: A change to `skills/mddt/scripts/mddt_hook.py` needs [hooks](skills/mddt/references/hooks.md) and `tests/test_hook.py`.
   The hook does not import the checker, so the rest of the repository can stay unread.
   It repeats the checker's reading of `.mddtignore`, though, so a change to that reading in either script updates both, and their tests share its pattern cases.
-- **Licensing and configuration**: A change to `REUSE.toml`, `LICENSES/`, `.github/`, `.gitignore`, `.mddtignore`, or `.rumdl.toml` needs only this guide.
+- **Licensing and configuration**: A change to licensing or repository configuration, such as `REUSE.toml`, `LICENSES/`, `.github/`, or the dotfiles at the repository root, needs only this guide.
 
 ## Checker layout
 
