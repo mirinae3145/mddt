@@ -19,7 +19,7 @@ Once installed, the agent follows the skill's procedures, which say how to write
 Some requirements live only in the procedures, such as placing content before writing it, rewriting summaries once content settles, and rereading changed topics whole.
 
 - **[Writing and restructuring](skills/mddt/references/writing.md)**: Identifies the documents in scope, places content, chooses forms, changes structure, and checks the result by rereading and running the checker.
-- **[Restructuring an existing tree](skills/mddt/references/restructuring.md)**: Orders the writing steps for a whole tree, compares the result with the originals, and offers a review before completion.
+- **[Restructuring an existing tree](skills/mddt/references/restructuring.md)**: Orders the writing steps for a tree, with comparisons against the originals, and covers the independent review and large trees.
 - **[Reading](skills/mddt/references/reading.md)**: Selects an entry and files, reads them whole, and relies on the model's guarantees.
 
 A repository that adopts mddt for its documents therefore points its contributors to the skill and its procedures, not to the model alone.

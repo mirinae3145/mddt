@@ -30,7 +30,7 @@ The guidance states the following:
 - **Getting the skill**: Contributors use an installed copy of the skill or a checkout of the mddt repository.
   Either one gives them the reference documents and the checker.
 - **Entry**: Contributors start from the skill's entry, `SKILL.md`, which says which reference documents each task needs.
-  A link straight to one procedure can stand in for the skill, so that the model and the other procedure go unread.
+  A link straight to one procedure can stand in for the skill, so that the model and the other procedures go unread.
 - **Repository placement**: The guidance adds only what is specific to the repository.
   Examples are what the README holds, where canonical contracts live, and which index introduces the guides.
   Link to the procedures for their full steps rather than restating them, so that the guidance does not fall behind mddt.

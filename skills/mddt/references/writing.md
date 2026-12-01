@@ -115,7 +115,7 @@ Update links to the old path as [links resolve](model.md#links-between-documents
 ## Restructuring an existing tree
 
 A requested restructuring places existing content again rather than adding new content.
-[Restructuring an existing tree](restructuring.md) orders this procedure's steps for a whole tree, compares the result with the originals, and offers a review.
+[Restructuring an existing tree](restructuring.md) orders this procedure's steps for a tree, with comparisons against the originals, and covers the independent review and large trees.
 
 ## Checking
 
@@ -151,7 +151,7 @@ Findings the task did not cause, and requests to restructure, are handled as fol
 - **Existing errors**: Fix them inside the section you are editing, and report the rest without fixing them.
 - **Requested restructuring**: When the user asks for the structure to be reorganized, as in [restructuring an existing tree](restructuring.md), apply all structural findings.
   Apply sentence-level findings as well where the fix leaves the rendered document as it was, such as splitting lines for `line-sentences`.
-  Other sentence-level findings need rewriting, which the procedure's rewrites and forms pass take up.
+  Other sentence-level findings need rewriting, which the procedure's forms pass and rewrites take up before this check.
   A finding kept because its fix would separate a condition from what it qualifies is a valid outcome, like other warnings that remain after judgment.
   So is one in a block whose form a recognized convention fixes, or in a record kept as written.
 

@@ -1,8 +1,8 @@
 # Restructuring an existing tree
 
-A requested restructuring places existing content again rather than adding new content, as when a repository first brings its documents to the model.
-This document orders the steps of the [writing procedure](writing.md) for a whole tree, and it covers the review before completion and large trees.
-Read the writing procedure as well, since each step applies it.
+A requested restructuring places existing content again rather than adding new content, as in the first restructuring when [adopting mddt in a repository](adopting.md).
+This document orders the steps of the [writing procedure](writing.md) for a tree, with comparisons against the originals, and covers the independent review and large trees.
+Read the writing procedure as well, since the steps apply its parts.
 
 ## Steps
 
@@ -27,6 +27,7 @@ Take the steps in this order, so that moves, the forms pass, rewrites, and check
    Rules or steps written as prose are common cases.
    Split sentences and paragraphs over the [length limits](model.md#paragraphs-and-sentences) where each condition stays with what it qualifies, and keep them whole where it would not.
    Compare each block's facts before and after, including which item each condition qualifies, as [choosing forms](writing.md#choosing-forms) describes.
+   - Run the checker on the moved documents first, since the baseline's lines no longer match them.
    - The pass leaves the records that step 3 keeps as written.
 1. Rewrite the parts and topics whose question the new structure changed.
    Then rewrite overviews and parent summaries from the deepest changed documents up, as [rules for new writing](writing.md#rules-for-new-writing) describe.
@@ -53,7 +54,8 @@ When no one can answer the offer, or the requester declines it, the report says 
 
 A large tree can be restructured one subtree at a time, from the entry document down.
 
-A writer who can delegate can offer, before the forms pass, to run it and the source review in parallel batches of files.
+A writer who can delegate can offer, before the forms pass, to run it in parallel batches of files.
+A source review that the requester chooses can run in batches as well, by agents that did not make the changes they review.
 A reading review splits by reader task instead, since it follows the tree from its entry.
 Each batch gets the same brief and reports the passages it is unsure of.
-The writer checks each batch's changes against the originals, reading the reported passages, before accepting it.
+The writer checks each forms-pass batch's changes against the originals, reading the reported passages, before accepting it.

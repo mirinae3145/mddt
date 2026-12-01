@@ -41,7 +41,7 @@ It also covers growing and shrinking structure and checking the result.
 Read the document model as well, since the writing procedure applies it rather than repeating it.
 
 When a request asks to restructure existing documents, also read [restructuring an existing tree](references/restructuring.md).
-It orders the writing steps for a whole tree, compares the result with the originals, and offers a review before completion.
+It orders the writing steps for a tree, with comparisons against the originals, and covers the independent review and large trees.
 
 When making mddt part of a repository's writing conventions, read [adopting mddt in a repository](references/adopting.md).
 It covers choosing documents and their entries, what contributor guidance requires, the first restructuring, and an optional CI check.
@@ -65,7 +65,7 @@ uv run <skill-dir>/scripts/mddt.py FILE...
 Each finding comes with fix guidance, so read the output whole rather than filtering it.
 Errors make the command exit with status 1.
 Apply the findings as described in [checking](references/writing.md#checking), which limits them to what the current task created or made worse.
-A requested restructuring applies more of them, including the sentence-level findings that its forms pass takes up.
+A requested restructuring applies all structural findings and takes up sentence-level ones in its forms pass and rewrites.
 
 The [checker reference](references/checker.md) covers running the checker, its findings and output, its options, the files and links it checks, its exit statuses, and its versions.
 Read it in these cases:
