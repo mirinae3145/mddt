@@ -123,6 +123,8 @@ It applies the other steps of this procedure in this order, so that moves, the f
 1. Note the question, kind, and reader of each file and topic.
    Also note links into the tree from outside the collection, such as other repositories or instructions, which the checker cannot see.
 1. Design the target tree from the entry document down before moving anything, placing each topic as [placing a document](#placing-a-document) describes.
+   When the request does not settle the target tree or which documents the restructuring covers, show the design to the requester first.
+   When no one can answer, follow the design and report it with the result.
 1. Move files first and headings within files second, updating the links to each moved target.
    Keep the wording of moved content, as [growing and shrinking](#growing-and-shrinking) describes.
 1. Make a forms pass over each block outside the parts and topics whose question the new structure changed, whether it moved or not.
