@@ -32,11 +32,12 @@ Take the steps in this order, so that moves, the forms pass, rewrites, and check
    Split sentences and paragraphs over the [length limits](model.md#paragraphs-and-sentences) where each condition stays with what it qualifies, and keep them whole where it would not.
    Compare each block's facts before and after, including which item each condition qualifies, as [choosing forms](writing.md#choosing-forms) describes.
    - Run the checker on the moved documents first, since the baseline's lines no longer match them.
+   - Take up its structural findings in these blocks before the pass, as [checking](writing.md#checking) describes, because structural fixes move sentences.
    - The pass leaves the records that step 3 keeps as written.
 1. Rewrite the parts and topics whose question the new structure changed.
    Then rewrite overviews and parent summaries from the deepest changed documents up, as [rules for new writing](writing.md#rules-for-new-writing) describe.
 1. Check the result as [checking](writing.md#checking) describes for a requested restructuring, running the checker on the whole collection.
-   Compare the facts of each rewritten part and topic with the originals, since earlier steps compared the moves and the forms pass.
+   Compare the facts of each rewritten or fixed part and topic with the originals, since earlier steps compared the moves and the forms pass.
 
 Keep moves, the forms pass, and rewrites in separate steps that a reviewer can follow, such as separate commits.
 Report outside links whose targets changed, since updating them lies outside the collection.
