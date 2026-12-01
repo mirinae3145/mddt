@@ -44,7 +44,8 @@ Report outside links whose targets changed, since updating them lies outside the
 ## Independent review
 
 The writer can miss what the result says differently from the originals and where a reader cannot follow it.
-Before reporting completion, offer the requester a review by readers who did not do it, such as another person, a fresh session, or another agent.
+Before reporting completion, offer the requester a review by readers who did not do the work.
+Such a reader can be another person, a fresh session, or another agent.
 Give the reviewers the documents and the readers noted in step 2, but not the writer's conclusions.
 The requester chooses either or both of these reviews:
 

@@ -11,6 +11,8 @@ Each entry says briefly what the term means and points to where it is defined, s
 - **Document set**: Several files that a landing page introduces together, as [document kinds](kinds.md#document-kinds) describes.
 - **Document tree**: An entry document and its descendants, as [files and topics](model.md#files-and-topics) describes.
 - **Entry document**: A document that needs no parent, as [files and topics](model.md#files-and-topics) describes.
+- **Forms pass**: The step of a requested restructuring that goes over the blocks the restructuring does not rewrite.
+  It corrects their forms and their overlong sentences and paragraphs, as [restructuring an existing tree](restructuring.md) describes.
 - **Lateral link**: A link to a related topic outside the reader's downward path, as [links between documents](model.md#links-between-documents) describes.
 - **Name**: A lead-in that says what a list item is about, as [names](model.md#names) describes.
 - **Part**: An H2 without H3 children, or an H3 section of a topic, as [headings and promotion](model.md#headings-and-promotion) describes.
