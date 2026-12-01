@@ -11,7 +11,7 @@ description: >
   value updates, or for formatting-only changes that leave structure unchanged.
 license: CC-BY-4.0 for the instructions and references; MIT for the scripts; copyright 2026 Taeha Shin
 metadata:
-  version: "2.0"
+  version: "2.1"
 ---
 
 # mddt
@@ -37,8 +37,11 @@ When a term such as part or division is unclear, look it up in the [terms](refer
 Before creating a document or adding, moving, or removing content in one, read [writing and restructuring](references/writing.md).
 For existing documents, first check which ones the request and the collection's own conventions bring within the model's scope.
 The procedure covers placing content in the tree, choosing forms, and writing new material.
-It also covers growing and shrinking structure, restructuring an existing tree, and checking the result.
+It also covers growing and shrinking structure and checking the result.
 Read the document model as well, since the writing procedure applies it rather than repeating it.
+
+When a request asks to restructure existing documents, also read [restructuring an existing tree](references/restructuring.md).
+It orders the writing steps for a tree, with comparisons against the originals, and covers the independent review and large trees.
 
 When making mddt part of a repository's writing conventions, read [adopting mddt in a repository](references/adopting.md).
 It covers choosing documents and their entries, what contributor guidance requires, the first restructuring, and an optional CI check.
@@ -62,7 +65,7 @@ uv run <skill-dir>/scripts/mddt.py FILE...
 Each finding comes with fix guidance, so read the output whole rather than filtering it.
 Errors make the command exit with status 1.
 Apply the findings as described in [checking](references/writing.md#checking), which limits them to what the current task created or made worse.
-A requested restructuring applies more of them, though not every sentence-level finding.
+A requested restructuring treats every structural finding as its own and takes up sentence-level ones in its forms pass and rewrites.
 
 The [checker reference](references/checker.md) covers running the checker, its findings and output, its options, the files and links it checks, its exit statuses, and its versions.
 Read it in these cases:

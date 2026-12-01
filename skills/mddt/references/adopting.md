@@ -13,7 +13,7 @@ Identify the entry of each independent tree in scope, and introduce from the rep
 Leave out documents that are not meant to follow it, such as user-provided originals, generated material, templates, and fixtures.
 List them in a `.mddtignore`, as the [ignore file](ignore-file.md) describes, so that every check skips them.
 
-Changelogs and MADR decision records need no entry, because the checker already applies their [conventions](conventions.md).
+Changelogs and MADR decision records need no line in `.mddtignore`, because the checker already applies their [conventions](conventions.md).
 The repository's Markdown linter keeps its formatting rules, which mddt does not cover.
 
 ## Contributor guidance
@@ -30,7 +30,7 @@ The guidance states the following:
 - **Getting the skill**: Contributors use an installed copy of the skill or a checkout of the mddt repository.
   Either one gives them the reference documents and the checker.
 - **Entry**: Contributors start from the skill's entry, `SKILL.md`, which says which reference documents each task needs.
-  A link straight to one procedure can stand in for the skill, so that the model and the other procedure go unread.
+  A link straight to one procedure can stand in for the skill, so that the model and the other procedures go unread.
 - **Repository placement**: The guidance adds only what is specific to the repository.
   Examples are what the README holds, where canonical contracts live, and which index introduces the guides.
   Link to the procedures for their full steps rather than restating them, so that the guidance does not fall behind mddt.
@@ -58,7 +58,8 @@ Add it before the first restructuring, or in the same change, so that reviewers 
 ## First restructuring
 
 Existing documents rarely follow the model, so adoption usually starts with a restructuring of the whole collection.
-Carry it out as [restructuring an existing tree](writing.md#restructuring-an-existing-tree) describes, as a change of its own rather than alongside other work.
+Carry it out as [restructuring an existing tree](restructuring.md) describes, as a change of its own rather than alongside other work.
+The `.mddtignore` and [contributor guidance](#contributor-guidance) that adoption adds can still join that change.
 Its baseline of findings shows where the documents started, and it is not a target to drive to zero.
 Warnings that remain after judgment are a valid outcome, as [checking](writing.md#checking) describes.
 
