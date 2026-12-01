@@ -149,7 +149,7 @@ Findings the task did not cause, and requests to restructure, are handled as fol
 
 - **Existing warnings**: Leave them, or reconsider them while giving the existing structure priority.
 - **Existing errors**: Fix them inside the section you are editing, and report the rest without fixing them.
-- **Requested restructuring**: When the user asks for the structure to be reorganized, as in [restructuring an existing tree](restructuring.md), apply all structural findings.
+- **Requested restructuring**: When the user asks to reorganize the structure, as in [restructuring an existing tree](restructuring.md), treat every structural finding as the task's own.
   Apply sentence-level findings as well where the fix leaves the rendered document as it was, such as splitting lines for `line-sentences`.
   Other sentence-level findings need rewriting, which the procedure's forms pass and rewrites take up before this check.
   A finding kept because its fix would separate a condition from what it qualifies is a valid outcome, like other warnings that remain after judgment.
