@@ -5,6 +5,28 @@
 This file records the changes in each version of the mddt skill, newest first.
 The [contributing guide](CONTRIBUTING.md#versions) says what each number of a version means.
 
+## 2.1 &mdash; 2026-12-01
+
+### Added
+
+- **Restructuring reference**: [Restructuring an existing tree](skills/mddt/references/restructuring.md) is now a reference of its own.
+  `SKILL.md` asks agents to read it when a request asks to restructure existing documents, and the writing procedure keeps a summary and a link.
+- **Independent review**: Before reporting completion, the writer offers a source review, a reading review, or both, by readers who did not do the work.
+- **Delegation**: A writer who can delegate can offer to run the forms pass and a source review in parallel batches of files.
+
+### Changed
+
+- **Forms pass**: A requested restructuring now makes a forms pass over every block that it does not rewrite, whether the block moved or not.
+  The pass changes forms that depart from their defaults without a reason, splits overlong sentences and paragraphs, and compares each block's facts.
+- **Design**: The design says which records stay as written.
+  Such a record still takes link updates and the fixes of its errors, and one that must stay untouched goes in a `.mddtignore` instead.
+  The writer shows the design first when the request and project guidance leave that choice, the target tree, or the scope open.
+- **Comparisons**: The content is compared right after the moves, where sorted lines show dropped or duplicated content.
+  The final check then compares only rewritten or fixed parts.
+- **Several trees**: A restructuring designs all trees in scope together and can then take the later steps one tree at a time.
+- **Structural findings**: A restructuring treats every structural finding as its own, so its warnings are judged as in any task rather than cleared.
+- **Adoption**: The `.mddtignore` and contributor guidance can join the first restructuring, and changelogs and MADR records need no `.mddtignore` line.
+
 ## 2.0 &mdash; 2026-11-26
 
 This version changes errors in two ways:
