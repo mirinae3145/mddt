@@ -6,6 +6,10 @@ Read the writing procedure as well, since the steps apply its parts.
 
 ## Steps
 
+When the scope holds several trees, such as a repository's documentation and a skill, take steps 1 to 3 for all of them together.
+Content can move between them, and the collection overview introduces their entries.
+The later steps can then go one tree at a time.
+
 Take the steps in this order, so that moves, the forms pass, rewrites, and checks do not undo one another:
 
 1. Read the tree from its entry document, as [choosing files](reading.md#choosing-files) describes, and run the checker on the whole collection, adding `--review` only for that tree.
