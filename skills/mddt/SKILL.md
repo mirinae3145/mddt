@@ -40,6 +40,9 @@ The procedure covers placing content in the tree, choosing forms, and writing ne
 It also covers growing and shrinking structure, restructuring an existing tree, and checking the result.
 Read the document model as well, since the writing procedure applies it rather than repeating it.
 
+When a request asks to restructure existing documents, also read [restructuring an existing tree](references/restructuring.md).
+It orders the writing steps for a whole tree and adds comparisons with the originals and an offer of review.
+
 When making mddt part of a repository's writing conventions, read [adopting mddt in a repository](references/adopting.md).
 It covers choosing documents and their entries, what contributor guidance requires, the first restructuring, and an optional CI check.
 
