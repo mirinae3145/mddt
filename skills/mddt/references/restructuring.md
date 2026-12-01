@@ -1,7 +1,12 @@
 # Restructuring an existing tree
 
-A requested restructuring, such as bringing a repository's documents to the model for the first time, places existing content again rather than adding new content.
-It applies the other steps of the [writing procedure](writing.md) in this order, so that moves, the forms pass, rewrites, and checks do not undo one another:
+A requested restructuring places existing content again rather than adding new content, as when a repository first brings its documents to the model.
+This document orders the steps of the [writing procedure](writing.md) for a whole tree, and it covers the review before completion and large trees.
+Read the writing procedure as well, since each step applies it.
+
+## Steps
+
+Take the steps in this order, so that moves, the forms pass, rewrites, and checks do not undo one another:
 
 1. Read the tree from its entry document, as [choosing files](reading.md#choosing-files) describes, and run the checker on the whole collection, adding `--review` only for that tree.
    Keep the findings as a baseline to compare the result with, not as a list of work to clear.
@@ -28,6 +33,11 @@ It applies the other steps of the [writing procedure](writing.md) in this order,
 1. Check the result as [checking](writing.md#checking) describes for a requested restructuring, running the checker on the whole collection.
    Compare the facts of each rewritten part and topic with the originals, since earlier steps compared the moves and the forms pass.
 
+Keep moves, the forms pass, and rewrites in separate steps that a reviewer can follow, such as separate commits.
+Report outside links whose targets changed, since updating them lies outside the collection.
+
+## Independent review
+
 The writer can miss what the result says differently from the originals and where a reader cannot follow it.
 Before reporting completion, offer the requester a review by readers who did not do it, such as another person, a fresh session, or another agent.
 Give the reviewers the documents and the readers noted in step 2, but not the writer's conclusions.
@@ -39,10 +49,10 @@ The requester chooses either or both of these reviews:
 Fix the findings that the restructuring caused, check the result again, and report those that the originals already had.
 When no one can answer the offer, or the requester declines it, the report says that no review was made.
 
-Keep moves, the forms pass, and rewrites in separate steps that a reviewer can follow, such as separate commits.
-Report outside links whose targets changed, since updating them lies outside the collection.
+## Large trees
 
 A large tree can be restructured one subtree at a time, from the entry document down.
+
 A writer who can delegate can offer, before the forms pass, to run it and the source review in parallel batches of files.
 A reading review splits by reader task instead, since it follows the tree from its entry.
 Each batch gets the same brief and reports the passages it is unsure of.

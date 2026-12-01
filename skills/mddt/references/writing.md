@@ -2,7 +2,7 @@
 
 This procedure applies the [document model](model.md) when creating a document, adding, moving, or removing content in one, or restructuring a tree.
 It covers placing a document in the tree, choosing forms, and rules for new writing.
-It also covers growing and shrinking structure, restructuring an existing tree, and checking the result.
+It also covers growing and shrinking structure and checking the result, and it introduces the procedure for restructuring an existing tree.
 The model holds the rules, and this document adds only the steps and the rules that apply only when writing.
 
 ## Placing a document
@@ -114,7 +114,8 @@ Update links to the old path as [links resolve](model.md#links-between-documents
 
 ## Restructuring an existing tree
 
-A requested restructuring places existing content again, and [restructuring an existing tree](restructuring.md) gives the order of steps, comparisons, and reviews it follows.
+A requested restructuring places existing content again rather than adding new content.
+[Restructuring an existing tree](restructuring.md) orders this procedure's steps for a whole tree, compares the result with the originals, and offers a review.
 
 ## Checking
 

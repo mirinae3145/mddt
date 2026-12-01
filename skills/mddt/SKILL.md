@@ -37,11 +37,11 @@ When a term such as part or division is unclear, look it up in the [terms](refer
 Before creating a document or adding, moving, or removing content in one, read [writing and restructuring](references/writing.md).
 For existing documents, first check which ones the request and the collection's own conventions bring within the model's scope.
 The procedure covers placing content in the tree, choosing forms, and writing new material.
-It also covers growing and shrinking structure, restructuring an existing tree, and checking the result.
+It also covers growing and shrinking structure and checking the result.
 Read the document model as well, since the writing procedure applies it rather than repeating it.
 
 When a request asks to restructure existing documents, also read [restructuring an existing tree](references/restructuring.md).
-It orders the writing steps for a whole tree and adds comparisons with the originals and an offer of review.
+It orders the writing steps for a whole tree, compares the result with the originals, and offers a review before completion.
 
 When making mddt part of a repository's writing conventions, read [adopting mddt in a repository](references/adopting.md).
 It covers choosing documents and their entries, what contributor guidance requires, the first restructuring, and an optional CI check.
