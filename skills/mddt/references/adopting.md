@@ -13,7 +13,7 @@ Identify the entry of each independent tree in scope, and introduce from the rep
 Leave out documents that are not meant to follow it, such as user-provided originals, generated material, templates, and fixtures.
 List them in a `.mddtignore`, as the [ignore file](ignore-file.md) describes, so that every check skips them.
 
-Changelogs and MADR decision records need no entry, because the checker already applies their [conventions](conventions.md).
+Changelogs and MADR decision records need no line in `.mddtignore`, because the checker already applies their [conventions](conventions.md).
 The repository's Markdown linter keeps its formatting rules, which mddt does not cover.
 
 ## Contributor guidance
@@ -59,6 +59,7 @@ Add it before the first restructuring, or in the same change, so that reviewers 
 
 Existing documents rarely follow the model, so adoption usually starts with a restructuring of the whole collection.
 Carry it out as [restructuring an existing tree](writing.md#restructuring-an-existing-tree) describes, as a change of its own rather than alongside other work.
+The `.mddtignore` and [contributor guidance](#contributor-guidance) that adoption adds can still join that change.
 Its baseline of findings shows where the documents started, and it is not a target to drive to zero.
 Warnings that remain after judgment are a valid outcome, as [checking](writing.md#checking) describes.
 
