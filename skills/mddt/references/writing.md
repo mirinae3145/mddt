@@ -127,6 +127,9 @@ It applies the other steps of this procedure in this order, so that moves, the f
    When no one can answer, follow the design and report it with the result.
 1. Move files first and headings within files second, updating the links to each moved target.
    Keep the wording of moved content, as [growing and shrinking](#growing-and-shrinking) describes.
+   Then compare the content before and after the moves, so that none was dropped or duplicated.
+   While the wording is kept, comparing sorted lines other than headings and blank lines, with duplicates kept, can show this.
+   The differences left should be only the changes that the moves required, such as updated links.
 1. Make a forms pass over each block outside the parts and topics whose question the new structure changed, whether it moved or not.
    Change each block whose form departs from its [default form](kinds.md#default-forms) without a reason in [sections, lists, and tables](model.md#sections-lists-and-tables) or in a [recognized convention](conventions.md).
    Rules or steps written as prose are common cases.
@@ -135,7 +138,7 @@ It applies the other steps of this procedure in this order, so that moves, the f
 1. Rewrite the parts and topics whose question the new structure changed.
    Then rewrite overviews and parent summaries from the deepest changed documents up, as [rules for new writing](#rules-for-new-writing) describe.
 1. Check the result as [checking](#checking) describes for a requested restructuring, running the checker on the whole collection.
-   Compare the facts in the original and new documents, so that the moves neither dropped nor duplicated content.
+   Compare the facts of each rewritten part and topic with the originals, since earlier steps compared the moves and the forms pass.
 
 The writer can miss what the result says differently from the originals and where a reader cannot follow it.
 Before reporting completion, offer the requester a review by readers who did not do it, such as another person, a fresh session, or another agent.
