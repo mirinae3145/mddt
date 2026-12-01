@@ -99,7 +99,7 @@ Structure changes as content grows or shrinks, and the promotion ladder in [head
 
 Moving content does not rewrite it.
 Keep the wording of moved content unless the move itself requires a change, such as replacing a position word with a link.
-Restructuring alone rewrites only a part or topic whose question the current task changed, apart from the form changes that [restructuring an existing tree](#restructuring-an-existing-tree) makes.
+Restructuring alone rewrites a part or topic whose question the task changed and restates the forms of the rest, as [restructuring an existing tree](#restructuring-an-existing-tree) describes.
 A task can also request content changes, such as adding, removing, correcting, or condensing facts.
 A part or topic that receives one may be rewritten as far as that change reaches.
 
@@ -115,25 +115,43 @@ Update links to the old path as [links resolve](model.md#links-between-documents
 ## Restructuring an existing tree
 
 A requested restructuring, such as bringing a repository's documents to the model for the first time, places existing content again rather than adding new content.
-It applies the other steps of this procedure in the following order, so that moves, rewrites, and checks do not undo one another:
+It applies the other steps of this procedure in this order, so that moves, rewrites, the forms pass, and checks do not undo one another:
 
 1. Read the tree from its entry document, as [choosing files](reading.md#choosing-files) describes, and run the checker on the whole collection, adding `--review` only for that tree.
    Keep the findings as a baseline to compare the result with, not as a list of work to clear.
+   Keep the original documents as well, such as a base revision or a copy, because later comparisons rely on them.
 1. Note the question, kind, and reader of each file and topic.
    Also note links into the tree from outside the collection, such as other repositories or instructions, which the checker cannot see.
 1. Design the target tree from the entry document down before moving anything, placing each topic as [placing a document](#placing-a-document) describes.
 1. Move files first and headings within files second, updating the links to each moved target.
    Keep the wording of moved content, as [growing and shrinking](#growing-and-shrinking) describes.
-1. Rewrite only the parts and topics whose question the new structure changed.
-   In other moved content, change each block whose form departs from its [default form](kinds.md#default-forms) without a reason in [sections, lists, and tables](model.md#sections-lists-and-tables).
-   Compare its facts before and after, as [choosing forms](#choosing-forms) describes.
+1. Rewrite the parts and topics whose question the new structure changed.
    Then rewrite overviews and parent summaries from the deepest changed documents up, as [rules for new writing](#rules-for-new-writing) describe.
+1. Make a forms pass over the rest of the moved content, block by block, since the moves kept forms the new structure may not suit.
+   Change each block whose form departs from its [default form](kinds.md#default-forms) without a reason in [sections, lists, and tables](model.md#sections-lists-and-tables).
+   Rules or steps written as prose are common cases.
+   Split long sentences and paragraphs where each condition stays with what it qualifies, and keep them whole where it would not.
+   Compare each block's facts before and after, including which item each condition qualifies, as [choosing forms](#choosing-forms) describes.
 1. Check the result as [checking](#checking) describes for a requested restructuring, running the checker on the whole collection.
-   Compare the facts in the old and new documents, so that the moves neither dropped nor duplicated content.
+   Compare the facts in the original and new documents, so that the moves neither dropped nor duplicated content.
 
-Keep moves and rewrites in separate steps that a reviewer can follow, such as separate commits.
-A large tree can be restructured one subtree at a time, from the entry document down.
+The writer can miss what the result says differently from the originals and where a reader cannot follow it.
+Before reporting completion, offer whoever requested the restructuring a review by readers who did not do it, such as a fresh session or another agent.
+Give them the documents but not the writer's conclusions, and choose either or both of these reviews:
+
+- **Source review**: Compares the result with the original documents for lost or added facts, conditions that moved to another item, and changed dates.
+- **Reading review**: Follows the tree from its entry through its readers' tasks, as [reading a document tree](reading.md) describes, and reports where a task fails.
+
+Fix the findings that the restructuring caused, and report those that the originals already had.
+When no review is made, the report says so.
+
+Keep moves, rewrites, and the forms pass in separate steps that a reviewer can follow, such as separate commits.
 Report outside links whose targets changed, since updating them lies outside the collection.
+
+A large tree can be restructured one subtree at a time, from the entry document down.
+A writer who can hand work to other agents can offer to run the forms pass and the reviews as parallel batches of files.
+Each batch gets the same brief and reports the passages it is unsure of.
+The writer compares each batch's result with the originals and checks those passages before accepting it.
 
 ## Checking
 
@@ -169,8 +187,8 @@ Findings the task did not cause, and requests to restructure, are handled as fol
 - **Existing errors**: Fix them inside the section you are editing, and report the rest without fixing them.
 - **Requested restructuring**: When the user asks for the structure to be reorganized, as in [restructuring an existing tree](#restructuring-an-existing-tree), apply all structural findings.
   Apply sentence-level findings as well where the fix leaves the rendered document as it was, such as splitting lines for `line-sentences`.
-  Other sentence-level findings need rewriting, so fix them only in parts and topics that [growing and shrinking](#growing-and-shrinking) lets the task rewrite.
-  Elsewhere leave them; like other warnings that remain after judgment, they are a valid outcome.
+  Other sentence-level findings need rewriting, which the procedure's rewrites and forms pass take up.
+  A finding kept because its fix would separate a condition from what it qualifies is a valid outcome, like other warnings that remain after judgment.
 
 When a structural finding is unclear, read the outline the checker prints for that file.
 It shows how each H2 was classified, the deepest list nesting in each section, and how many items carry names in each form.
