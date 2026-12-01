@@ -152,7 +152,7 @@ Findings the task did not cause, and requests to restructure, are handled as fol
 - **Requested restructuring**: When the user asks to reorganize the structure, as in [restructuring an existing tree](restructuring.md), treat every structural finding as the task's own.
   Apply sentence-level findings as well where the fix leaves the rendered document as it was, such as splitting lines for `line-sentences`.
   Other sentence-level findings need rewriting, which the procedure's forms pass and rewrites take up before this check.
-  A finding kept because its fix would separate a condition from what it qualifies is a valid outcome, like other warnings that remain after judgment.
+  Such a finding is a valid outcome when its fix would separate a condition from what it qualifies, like other warnings that remain after judgment.
   So is one in a block whose form a recognized convention fixes, or in a record kept as written.
 
 When a structural finding is unclear, read the outline the checker prints for that file.

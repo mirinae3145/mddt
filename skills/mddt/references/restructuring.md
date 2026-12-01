@@ -21,6 +21,8 @@ Take the steps in this order, so that moves, the forms pass, rewrites, and check
    Also decide which records of a past state, such as decided decision records and dated history entries, the project keeps as written.
    When the request and the project's guidance leave that choice, the target tree, or the scope open, show the design to the requester first.
    When no one can answer, follow the design and report it with the result.
+   - The forms pass and the rewrites leave a kept record, which still takes link updates and the fixes of its errors.
+   - List a record that must stay untouched in a `.mddtignore` instead, as the [ignore file](ignore-file.md) describes, so that the checks skip it.
 1. Move files first and headings within files second, updating the links to each moved target.
    Keep the wording of moved content, as [growing and shrinking](writing.md#growing-and-shrinking) describes.
    Then compare the content before and after the moves, so that none was dropped or duplicated.
