@@ -707,6 +707,18 @@ class TreeRules(CheckerCase):
         })
         self.assertEqual(found, [('a/d.md', 'doc-unlinked'), ('b.md', 'doc-unlinked')])
 
+    def test_index_files_are_files_named_without_regard_to_case(self):
+        # A folder named like an index file is not one, so the root README
+        # stays the parent of docs/a.md and must link it.
+        (self.dir / 'docs/README.md').mkdir(parents=True)
+        found = self.tree({
+            'README.md': '# R\n\nSee [guide](guide/).\n',
+            'docs/a.md': '# A\n\nOverview.\n',
+            'guide/Index.MD': '# Guide\n\nSee [B](b.md).\n',
+            'guide/b.md': '# B\n\nOverview.\n',
+        })
+        self.assertEqual(found, [('docs/a.md', 'doc-unlinked')])
+
     def test_entry_documents_need_no_parent(self):
         found = self.tree({
             'README.md': '# R\n\nOverview.\n',

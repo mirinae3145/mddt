@@ -1132,11 +1132,25 @@ class FileCheck:
         return lines
 
 
-def index_file(folder: Path, skip: Path | None = None) -> Path | None:
+@cache
+def index_files(folder: Path) -> dict[str, Path]:
+    """Map the lowercase names of a folder's index files to their paths.
+
+    Names are compared without case, so the folder is listed to learn each
+    file's actual name. Only entries with an index name are then checked for
+    being files: each check queries the file system, which is slow on network
+    mounts for folders of many entries. Documents do not change during a run,
+    so each folder is read once.
+    """
     try:
-        names = {p.name.lower(): p for p in folder.iterdir() if p.is_file()}
+        return {p.name.lower(): p for p in folder.iterdir()
+                if p.name.lower() in INDEX_NAMES and p.is_file()}
     except OSError:  # pragma: no cover - an unreadable folder, which tests cannot create portably
-        return None
+        return {}
+
+
+def index_file(folder: Path, skip: Path | None = None) -> Path | None:
+    names = index_files(folder)
     for name in INDEX_NAMES:
         found = names.get(name)
         if found and found != skip:
