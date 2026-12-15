@@ -130,7 +130,8 @@ Check the result as follows:
    - **Requested content changes**: A part or topic that received a content change the task requested is reread, even when the task otherwise only restructures.
 1. Run the checker on the files within the model's scope that you created or changed.
    Check the whole collection when such a change adds, removes, moves, or renames a file, or removes, moves, or renames a heading.
-   After adding child documents, add `--review` to see links that lack summaries.
+   After adding child documents, also run it with `--review` on their parents to see links that lack summaries.
+   Outside a Git repository, give that run the collection root with `--root`, because file arguments alone set none and the summaries go unchecked.
    Information findings rest on approximate detection, so judge each one before acting on it.
    - **Reading the output**: Read the text output whole, since each code's fix guidance says how to apply its findings.
      A filter that keeps only finding lines hides that guidance and the `reread:` line, so a script that processes findings reads `--format json` instead.

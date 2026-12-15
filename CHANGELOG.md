@@ -5,6 +5,19 @@
 This file records the changes in each version of the mddt skill, newest first.
 The [contributing guide](CONTRIBUTING.md#versions) says what each number of a version means.
 
+## 2.2 &mdash; 2026-12-15
+
+This version keeps the minor number although errors change in one case.
+An entry without an index name that cannot be examined no longer hides its folder's index file.
+Where examining such an entry raises, as on Python 3.11 to 3.13, the folder's documents were given another parent and could get `doc-unlinked`.
+
+### Changed
+
+- **Index lookup**: The checker lists each folder once per run and checks only the entries named like an index file.
+  Runs whose links reach folders of many entries are therefore faster, most of all with `--review`.
+- **Review scope**: The writing procedure also runs `--review` on the parents of added documents, where links that lack summaries are reported.
+  Outside a Git repository, that run takes the collection root with `--root`.
+
 ## 2.1 &mdash; 2026-12-01
 
 ### Added

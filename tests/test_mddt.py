@@ -707,6 +707,41 @@ class TreeRules(CheckerCase):
         })
         self.assertEqual(found, [('a/d.md', 'doc-unlinked'), ('b.md', 'doc-unlinked')])
 
+    def test_index_files_are_files_named_without_regard_to_case(self):
+        # A folder named like an index file is not one, so the root README
+        # stays the parent of docs/a.md and must link it.
+        (self.dir / 'docs/README.md').mkdir(parents=True)
+        found = self.tree({
+            'README.md': '# R\n\nSee [guide](guide/).\n',
+            'docs/a.md': '# A\n\nOverview.\n',
+            'guide/Index.MD': '# Guide\n\nSee [B](b.md).\n',
+            'guide/b.md': '# B\n\nOverview.\n',
+        })
+        self.assertEqual(found, [('docs/a.md', 'doc-unlinked')])
+
+    def test_an_unreadable_entry_without_an_index_name_does_not_hide_an_index_file(self):
+        # Only entries named like an index file are checked for being files, so
+        # an entry that cannot be examined leaves docs/index.md the parent of
+        # docs/a.md. Examining it raises on Python 3.11 to 3.13; where it does
+        # not, the test passes whichever entries are checked.
+        if os.name == 'nt':
+            self.skipTest('POSIX directory permissions are unavailable')
+        outside = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, outside)
+        (outside / 'entry').write_text('', encoding='utf-8')
+        (self.dir / 'docs').mkdir()
+        (self.dir / 'docs/entry').symlink_to(outside / 'entry')
+        outside.chmod(0)
+        self.addCleanup(outside.chmod, 0o700)
+        if os.access(outside, os.X_OK):
+            self.skipTest('directory permissions do not deny this user access')
+        found = self.tree({
+            'README.md': '# R\n\nSee [docs](docs/).\n',
+            'docs/index.md': '# Docs\n\nSee [A](a.md).\n',
+            'docs/a.md': '# A\n\nOverview.\n',
+        })
+        self.assertEqual(found, [])
+
     def test_entry_documents_need_no_parent(self):
         found = self.tree({
             'README.md': '# R\n\nOverview.\n',
