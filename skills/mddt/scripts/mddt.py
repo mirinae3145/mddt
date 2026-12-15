@@ -1140,17 +1140,18 @@ def index_files(folder: Path) -> dict[str, Path]:
     file's actual name. Only entries with an index name are then checked for
     being files: each check queries the file system, which is slow on network
     mounts for folders of many entries. Documents do not change during a run,
-    so each folder is read once.
+    so each folder is read once. A failed reading raises and is not kept, so
+    the next lookup reads the folder again.
     """
-    try:
-        return {p.name.lower(): p for p in folder.iterdir()
-                if p.name.lower() in INDEX_NAMES and p.is_file()}
-    except OSError:  # pragma: no cover - an unreadable folder, which tests cannot create portably
-        return {}
+    return {p.name.lower(): p for p in folder.iterdir()
+            if p.name.lower() in INDEX_NAMES and p.is_file()}
 
 
 def index_file(folder: Path, skip: Path | None = None) -> Path | None:
-    names = index_files(folder)
+    try:
+        names = index_files(folder)
+    except OSError:  # pragma: no cover - an unreadable folder or index entry, which tests cannot create portably
+        return None
     for name in INDEX_NAMES:
         found = names.get(name)
         if found and found != skip:
